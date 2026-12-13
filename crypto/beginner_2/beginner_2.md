@@ -47,7 +47,7 @@ Output: Xem trong file output.txt (do quá dài)
 
 Để có thể hiểu được lời giải, ta có thể tìm hiểu định nghĩa và một số tính chất của ký hiệu Legendre ở dưới. Bạn đọc có thể tự chứng minh những tính chất này (hoặc nhờ AI giải thích :penguin:)
 
-Bên cạnh đó, ta sẽ tính ký hiệu Legendre thông qua **Định lý Euler**: $\left(\frac{a}{p}\right) \equiv a^{\frac{p - 1}{2}} \pmod p$.
+Bên cạnh đó, ta sẽ tính ký hiệu Legendre thông qua **Tiêu chuẩn Euler**: $\left(\frac{a}{p}\right) \equiv a^{\frac{p - 1}{2}} \pmod p$.
 
 Code tính:
 
