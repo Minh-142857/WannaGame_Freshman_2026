@@ -6,6 +6,8 @@
 
 **Người viết writeup:** Nguyễn Vũ Quang Minh (Minh-142857)
 
+**Advisor:** VuiVe
+
 # TÓM TẮT ĐỀ BÀI
 
 Tìm flag trong mã nguồn sau:
