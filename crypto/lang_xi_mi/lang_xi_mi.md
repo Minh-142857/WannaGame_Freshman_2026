@@ -55,7 +55,7 @@ Fermat Attack, RSA
 
 1. Cách hoạt động của mã hóa RSA: [**Nguồn tham khảo:** (Undergraduate texts in mathematics) Jeffrey Hoffstein, Jill Pipher, J.H. Silverman - An introduction to mathematical cryptography-Springer (2008)]
 
-![Cách hoạt động của mã hóa RSA](image\theory.PNG)
+![Cách hoạt động của mã hóa RSA](image/theory.PNG)
 
 2. Fermat Attack: [Link](https://www.google.com/goto?url=CAEScAHEIkXXD07Le6Eit_hRviPJwejfHEpEgrkzSAjdDsjCOEDma8GyaXvJPKHcQk9_6-FpLBDsryqpfXzTUoWr-LkYFxmeWiyKoM7awrdL91zuL-22LK79hfSoxAREHmoUatlzK_nlTtWQcNWsP8IInPk)
 
@@ -73,7 +73,7 @@ Từ mã nguồn ta có cấu trúc hoạt động của chương trình như sa
 
 Trong contest đã có 1 hint như sau:
 
-![Hint bài toán](image\hint.PNG)
+![Hint bài toán](image/hint.PNG)
 
 Từ mã nguồn ta có thể nhận ra pattern của RSA, và khi search trên Google 2 từ khóa trên, ta sẽ được đưa tới Fermat Attack - 1 dạng phân tích 2 thừa số nguyên tố gần nhau ($|p - q| \le N^{\frac{1}{4}}$). Chi tiết bạn đọc có thể xem lại trên phần Cơ sở lý thuyết.
 
@@ -81,7 +81,7 @@ Câu hỏi bây giờ chỉ còn là: Ta đã có code Fermat Attack (copy paste
 
 Ta đã biết `p`, `q` và `a`, `b` là 2 cặp số nguyên tố gần nhau. Thử nghiệm Fermat Attack trên `n * m`:
 
-![Kết quả chạy Fermat trên n * m](image\fermat_test.PNG)
+![Kết quả chạy Fermat trên n * m](image/fermat_test.PNG)
 
 Nhưng giải Fermat ra không đồng nghĩa với việc nó chắc chắn đúng. Tiếp tục thử GCD và kiểm tra 2 thứ:
 
@@ -106,7 +106,7 @@ print(isPrime(a))
 print(isPrime(b))
 ```
 
-![Kết quả kiểm chứng p, q, a, b có phải số nguyên tố không](image\check_prime.PNG)
+![Kết quả kiểm chứng p, q, a, b có phải số nguyên tố không](image/check_prime.PNG)
 
 2. `n` có bằng `p * a`, m có bằng `q * b` không?
 
@@ -115,7 +115,7 @@ print(n - p * a)
 print(m - q * b)
 ```
 
-![Kết quả kiểm chứng tích có bằng n, m không](image\check_equal.PNG)
+![Kết quả kiểm chứng tích có bằng n, m không](image/check_equal.PNG)
 
 Như vậy ta thấy `p`, `q`, `a`, `b` là các số nguyên tố thỏa mãn. Công việc cuối cùng là giải RSA, sau đó đổi kết quả ra `bytes` để lấy flag.
 
